@@ -1,0 +1,9 @@
+# One gloss per line.
+# Only add signs that remain semantically valid after left-right mirroring.
+# Directional, handedness-specific, body-side, and spatial-reference signs are usually NOT safe.
+HELLO
+THANK_YOU
+PLEASE
+GOOD
+BAD
+SORRY
