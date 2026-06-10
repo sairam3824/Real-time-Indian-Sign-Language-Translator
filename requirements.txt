@@ -1,0 +1,13 @@
+torch>=2.2
+torchvision>=0.17
+numpy>=1.24
+opencv-python>=4.9
+mediapipe>=0.10.9
+tqdm>=4.66
+scikit-learn>=1.4
+coremltools>=7.2
+streamlit>=1.32
+streamlit-webrtc>=0.47
+av>=11.0
+mlx-lm>=0.15; platform_system == "Darwin" and platform_machine == "arm64"
+sounddevice>=0.4

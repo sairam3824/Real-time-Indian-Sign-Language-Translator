@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Streamlit and notebook state
+.streamlit/
+.ipynb_checkpoints/
+
+# Project data and generated models
+data/raw/*
+data/processed/*
+models/*
+
+!data/raw/.gitkeep
+!data/raw/DATASET_SOURCE.json
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Media and model artifacts that are easy to regenerate or too large for git
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.mlpackage/
+*.mlmodelc/

@@ -1,0 +1,8 @@
+{
+  "name": "AI4Bharat INCLUDE",
+  "code_url": "https://github.com/AI4Bharat/INCLUDE",
+  "paper": "https://doi.org/10.1145/3394171.3413528",
+  "note": "INCLUDE's public GitHub repository is MIT licensed for code, but the dataset files are not reliably available through a stable direct URL from this script. Download the dataset only after reviewing the dataset terms from the authors/source page.",
+  "downloaded_to": "/Users/sairammaruri/Desktop/new projects - 2/Real-time Sign Language Translator/data/raw",
+  "status": "manual_license_review_required"
+}
