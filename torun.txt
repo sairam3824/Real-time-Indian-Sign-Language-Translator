@@ -1,0 +1,23 @@
+Real-time Sign Language Translator - Run Steps
+
+1) Open terminal in project root:
+   /Users/sairammaruri/Desktop/new projects - 2/Real-time Sign Language Translator
+
+2) Create and activate virtual environment:
+   python -m venv .venv
+   source .venv/bin/activate
+
+3) Install dependencies:
+   pip install -r requirements.txt
+
+4) Run Streamlit app:
+   streamlit run apps/streamlit/app.py
+
+5) Open browser (if not auto-opened):
+   http://localhost:8501
+
+Optional: Train model
+   python scripts/train.py --train-manifest data/processed/train.csv --val-manifest data/processed/val.csv --output-dir models/landmark_lstm
+
+Optional: Evaluate model
+   python scripts/eval.py --checkpoint models/landmark_lstm/best.pt --labels models/landmark_lstm/labels.json --test-manifest data/processed/test.csv
